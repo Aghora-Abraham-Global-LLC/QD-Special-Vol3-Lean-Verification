@@ -1,0 +1,11 @@
+name = "qd-special-vol3-lean"
+version = "1.0.0"
+defaultTargets = ["QdVol3Core", "qd_vol3_audit"]
+
+[[lean_lib]]
+name = "QdVol3Core"
+globs = ["QdVol3Core.*"]
+
+[[lean_exe]]
+name = "qd_vol3_audit"
+root = "QdVol3Audit"

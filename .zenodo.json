@@ -1,0 +1,32 @@
+{
+  "title": "Quantum Dilaton Special Series Vol. III - Lean 4.36.0 Formal Verification Archive",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda",
+      "affiliation": "BhutaDamaraSena R&D Labs, Aghora Abraham Global LLC, Albuquerque, NM, USA"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "Quantum Dilaton",
+    "Bogoliubov S-matrix",
+    "Schwarzian Polyakov",
+    "analog sonic horizon",
+    "trans-Planckian dispersion"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24769131",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24774147",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

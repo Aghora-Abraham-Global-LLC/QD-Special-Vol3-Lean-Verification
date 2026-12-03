@@ -1,0 +1,17 @@
+{
+  "archive": "QD-Special-Vol3-Lean-Verification",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_free": true,
+  "verification_mode": "KERNEL_ONLY",
+  "sorry_count": 0,
+  "sat_lrat_cert_count": 0,
+  "native_decide_count": 0,
+  "preprint_doi": "10.5281/zenodo.24769131",
+  "software_doi": "10.5281/zenodo.24774147",
+  "modules": [
+    "QdVol3Core.BogoliubovSymplectic",
+    "QdVol3Core.SchwarzianPolyakov",
+    "QdVol3Core.SonicHorizonCutoff"
+  ],
+  "status": "PASS"
+}
